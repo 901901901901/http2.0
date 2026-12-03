@@ -1,0 +1,39 @@
+{
+    "name":  "http2.0",
+    "version":  "3.1.1",
+    "description":  "Ultra-fast HTTP/2 client and server for node.js — zero-copy framing, zero-alloc hot paths, lock-free single-threaded design. Same architecture as node-http2.",
+    "type":  "module",
+    "main":  "./index.mjs",
+    "exports":  {
+                    ".":  "./index.mjs"
+                },
+    "dependencies":  {
+                         "http1.1":  "^2.0.0"
+                     },
+    "engines":  {
+                    "node":  "\u003e=16.0.0"
+                },
+    "repository":  {
+                       "type":  "git",
+                       "url":  "https://github.com/molnarg/node-http2"
+                   },
+    "homepage":  "https://github.com/molnarg/node-http2",
+    "keywords":  [
+                     "http",
+                     "http2",
+                     "zero-copy",
+                     "zero-alloc",
+                     "client",
+                     "server"
+                 ],
+    "author":  "Gabor Molnar \u003cgabor@molnar.es\u003e",
+    "license":  "MIT",
+    "readmeFilename":  "README.md",
+    "files":  [
+                  "index.mjs",
+                  "shared.mjs",
+                  "lib",
+                  "README.md",
+                  "LICENSE"
+              ]
+}
